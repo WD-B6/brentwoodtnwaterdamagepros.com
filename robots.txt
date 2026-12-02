@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brentwoodtnwaterdamagepros.com/sitemap.xml
